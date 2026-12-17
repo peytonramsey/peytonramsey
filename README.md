@@ -1,27 +1,24 @@
-# Hey, I’m Peyton
+# Hey, I'm Peyton 
 
-I’m a data scientist who likes building practical systems at the intersection of ML, analytics, and applied AI.
+I'm a data scientist who builds practical systems at the intersection of ML, analytics, and applied AI. I mostly work in Python, R, and SQL, and I spend a lot of time on ML workflows, RAG systems, and data products that make my day-to-day life (and other people's) easier.
 
-I mostly work in Python, R, and SQL, and I spend a lot of time building ML workflows, RAG systems, and data products that I find improve my (and others) day-to-day life.
+Most of what I build starts with a simple question: *why is this annoying, slow, noisy, or hard to trust, and how can I make it better?* I care most about work where the output is useful in the real world, not just technically impressive.
 
-A few projects that reflect that:
-- a compliance review platform built for a real insurance team
-- a financial news RAG analyst for fast, sourced market research
-- GymLog, a full-stack fitness app I built because I wanted one I’d actually use
-- Kaggle comps to maintain my modeling skills and as a fun outlet if I need a break from a stressful project
+## Selected work
 
-A lot of what I build starts with a pretty simple question: why is this annoying, slow, noisy, or hard to trust, and how can I make it better?
+- **Compliance review platform:** built for a real insurance team
+- **Financial news RAG analyst:** fast, sourced market research
+- **GymLog:** a full-stack fitness app I built because I wanted one I'd actually use
+- **Kaggle competitions:** a way to keep my modeling skills sharp, and a fun break from heavier projects
 
-I’m most interested in work where the output has to be useful in the real world, not just technical fluff.
+My pinned repos are below.
 
-Outside of work, I ran Division I cross country and track at UNH, and I’m usually into some combination of lifting, cycling, watching sports, and reading.
+## Outside of work
 
-## Featured work
-
-A few of the projects I’m most proud of are pinned below.
+I ran Division I cross country and track at UNH. These days I'm usually into some mix of lifting, cycling, watching sports, and reading.
 
 ## Connect
 
-- Portfolio: [[my portfolio]](https://peytonramsey.github.io/)
-- LinkedIn: [[my LinkedIn]](https://www.linkedin.com/in/peytonr-msba/)
-- Email: ramseypeyton@gmail.com 
+- [Portfolio](https://peytonramsey.github.io/)
+- [LinkedIn](https://www.linkedin.com/in/peytonr-msba/)
+- [Email](mailto:ramseypeyton@gmail.com)
